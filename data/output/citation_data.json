@@ -1,0 +1,905 @@
+{
+  "cards": [
+    {
+      "id": "paper-001",
+      "title": "External validation of a convolutional neural network artificial intelligence tool to predict malignancy in pulmonary nodules",
+      "year": 2020,
+      "citation_count": 67,
+      "global_cits": 67,
+      "ref_count": 23,
+      "venue": "Thorax",
+      "abstract": "BACKGROUND: Estimation of the risk of malignancy in pulmonary nodules detected by CT is central in clinical management. The use of artificial intelligence (AI) offers an opportunity to improve risk prediction. Here we compare the performance of an AI algorithm, the lung cancer prediction convolutional neural network (LCP-CNN), with that of the Brock University model, recommended in UK guidelines. METHODS: A dataset of incidentally detected pulmonary nodules measuring 5-15 mm was collected retrospectively from three UK hospitals for use in a validation study. Ground truth diagnosis for each nodule was based on histology (required for any cancer), resolution, stability or (for pulmonary lymph nodes only) expert opinion. There were 1397 nodules in 1187 patients, of which 234 nodules in 229 (19.3%) patients were cancer. Model discrimination and performance statistics at predefined score thresholds were compared between the Brock model and the LCP-CNN. RESULTS: The area under the curve for LCP-CNN was 89.6% (95% CI 87.6 to 91.5), compared with 86.8% (95% CI 84.3 to 89.1) for the Brock model (p≤0.005). Using the LCP-CNN, we found that 24.5% of nodules scored below the lowest cancer nodule score, compared with 10.9% using the Brock score. Using the predefined thresholds, we found that the LCP-CNN gave one false negative (0.4% of cancers), whereas the Brock model gave six (2.5%), while specificity statistics were similar between the two models. CONCLUSION: The LCP-CNN score has better discrimination and allows a larger proportion of benign nodules to be identified without missing cancers than the Brock model. This has the potential to substantially reduce the proportion of surveillance CT scans required and thus save significant resources.",
+      "tldr": "BACKGROUND: Estimation of the risk of malignancy in pulmonary nodules detected by CT is central in clinical management. The use of artificial intelligence (AI) offers an opportunity to improve risk prediction. Here we co...",
+      "authors": "David Baldwin, Jennifer K. Gustafson, L. Pickup, Carlos Arteta",
+      "arxiv_url": "https://doi.org/10.1136/thoraxjnl-2019-214104",
+      "action_label": "Open Publication Document",
+      "action_class": "doi",
+      "connected_ids": [
+        "paper-005",
+        "paper-004",
+        "paper-002"
+      ],
+      "in_degree": 3,
+      "out_degree": 2,
+      "is_milestone": true,
+      "related_papers": [
+        {
+          "id": "paper-005",
+          "title": "Artificial Intelligence-Based Mitosis Detection in Breast Cancer Histopathology Images Using Faster R-CNN and Deep CNNs",
+          "authors": "Tahir Mahmood, Muhammad Arsalan, Muhammad Owais, Min Beom Lee",
+          "venue": "Journal of Clinical Medicine",
+          "year": 2020,
+          "global_cits": 13,
+          "shared_count": 3,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        },
+        {
+          "id": "paper-004",
+          "title": "Artificial Intelligence Image Recognition Method Based on Convolutional Neural Network Algorithm",
+          "authors": "Youhui Tian",
+          "venue": "IEEE Access",
+          "year": 2020,
+          "global_cits": 88,
+          "shared_count": 2,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        },
+        {
+          "id": "paper-002",
+          "title": "Convolutional neural networks for wound detection: the role of artificial intelligence in wound care",
+          "authors": "Norihiko Ohura, Ryota Mitsuno, Masanobu Sakisaka, Yuta Terabe",
+          "venue": "Journal of Wound Care",
+          "year": 2019,
+          "global_cits": 67,
+          "shared_count": 2,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paper-002",
+      "title": "Convolutional neural networks for wound detection: the role of artificial intelligence in wound care",
+      "year": 2019,
+      "citation_count": 67,
+      "global_cits": 67,
+      "ref_count": 34,
+      "venue": "Journal of Wound Care",
+      "abstract": "OBJECTIVE: Telemedicine is an essential support system for clinical settings outside the hospital. Recently, the importance of the model for assessment of telemedicine (MAST) has been emphasised. The development of an eHealth-supported wound assessment system using artificial intelligence is awaited. This study explored whether or not wound segmentation of a diabetic foot ulcer (DFU) and a venous leg ulcer (VLU) by a convolutional neural network (CNN) was possible after being educated using sacral pressure ulcer (PU) data sets, and which CNN architecture was superior at segmentation. METHODS: CNNs with different algorithms and architectures were prepared. The four architectures were SegNet, LinkNet, U-Net and U-Net with the VGG16 Encoder Pre-Trained on ImageNet (Unet_VGG16). Each CNN learned the supervised data of sacral pressure ulcers (PUs). RESULTS: Among the four architectures, the best results were obtained with U-Net. U-Net demonstrated the second-highest accuracy in terms of the area under the curve (0.997) and a high specificity (0.943) and sensitivity (0.993), with the highest values obtained with Unet_VGG16. U-Net was also considered to be the most practical architecture and superior to the others in that the segmentation speed was faster than that of Unet_VGG16. CONCLUSION: The U-Net CNN constructed using appropriately supervised data was capable of segmentation with high accuracy. These findings suggest that eHealth wound assessment using CNNs will be of practical use in the future.",
+      "tldr": "OBJECTIVE: Telemedicine is an essential support system for clinical settings outside the hospital. Recently, the importance of the model for assessment of telemedicine (MAST) has been emphasised. The development of an eH...",
+      "authors": "Norihiko Ohura, Ryota Mitsuno, Masanobu Sakisaka, Yuta Terabe",
+      "arxiv_url": "https://doi.org/10.12968/jowc.2019.28.sup10.s13",
+      "action_label": "Open Publication Document",
+      "action_class": "doi",
+      "connected_ids": [],
+      "in_degree": 0,
+      "out_degree": 3,
+      "is_milestone": true,
+      "related_papers": []
+    },
+    {
+      "id": "paper-003",
+      "title": "The eye of artificial intelligence - Convolutional Neural Networks",
+      "year": 2024,
+      "citation_count": 95,
+      "global_cits": 95,
+      "ref_count": 19,
+      "venue": "Applied and Computational Engineering",
+      "abstract": "Inspired by the biological visual system, the convolutional neural network has been widely studied and invented in the field of artificial intelligence. As one of the important algorithms in artificial neural networks, convolutional neural networks have shown outstanding application potential in fields such as image recognition, computer vision, and natural language processing. This article will focus on exploring the powerful capabilities of convolutional neural networks in image processing. By delving into the implementation process of a convolutional neural network, readers will gain a deeper understanding of its working principles. In addition, this article will briefly introduce three classic models of convolutional neural networks, providing readers with more background knowledge. Next, this paper will analyze in detail two typical application cases of convolutional neural networks in the field of image processing: intelligent transportation systems and dental imaging technology. These cases demonstrate the successful application of convolutional neural networks in practical scenarios, pointing the way for their future development. In the future, convolutional neural networks will be more widely used in fields such as image and video processing as data scale increases and computing power improves. By using techniques such as model compression and hardware optimization, it is made more suitable for low-power and high-efficiency environments, and its interpretability and applicability are enhanced through data augmentation and model interpretation techniques.",
+      "tldr": "Inspired by the biological visual system, the convolutional neural network has been widely studied and invented in the field of artificial intelligence. As one of the important algorithms in artificial neural networks, c...",
+      "authors": "Jiamin Jiang",
+      "arxiv_url": "https://doi.org/10.54254/2755-2721/76/20240613",
+      "action_label": "Open Publication Document",
+      "action_class": "doi",
+      "connected_ids": [
+        "paper-005"
+      ],
+      "in_degree": 1,
+      "out_degree": 3,
+      "is_milestone": true,
+      "related_papers": [
+        {
+          "id": "paper-005",
+          "title": "Artificial Intelligence-Based Mitosis Detection in Breast Cancer Histopathology Images Using Faster R-CNN and Deep CNNs",
+          "authors": "Tahir Mahmood, Muhammad Arsalan, Muhammad Owais, Min Beom Lee",
+          "venue": "Journal of Clinical Medicine",
+          "year": 2020,
+          "global_cits": 13,
+          "shared_count": 3,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paper-004",
+      "title": "Artificial Intelligence Image Recognition Method Based on Convolutional Neural Network Algorithm",
+      "year": 2020,
+      "citation_count": 88,
+      "global_cits": 88,
+      "ref_count": 30,
+      "venue": "IEEE Access",
+      "abstract": "As an algorithm with excellent performance, convolutional neural network has been widely used in the field of image processing and achieved good results by relying on its own local receptive fields, weight sharing, pooling, and sparse connections. In order to improve the convergence speed and recognition accuracy of the convolutional neural network algorithm, this paper proposes a new convolutional neural network algorithm. First, a recurrent neural network is introduced into the convolutional neural network, and the deep features of the image are learned in parallel using the convolutional neural network and the recurrent neural network. Secondly, according to the idea of ResNet's skip convolution layer, a new residual module ShortCut3-ResNet is constructed. Then, a dual optimization model is established to realize the integrated optimization of the convolution and full connection process. Finally, the effects of various parameters of the convolutional neural network on the network performance are analyzed through simulation experiments, and the optimal network parameters of the convolutional neural network are finally set. Experimental results show that the convolutional neural network algorithm proposed in this paper can learn the diverse features of the image, and improve the accuracy of feature extraction and image recognition ability of the convolutional neural network.",
+      "tldr": "As an algorithm with excellent performance, convolutional neural network has been widely used in the field of image processing and achieved good results by relying on its own local receptive fields, weight sharing, pooli...",
+      "authors": "Youhui Tian",
+      "arxiv_url": "https://doi.org/10.1109/access.2020.3006097",
+      "action_label": "Open Publication Document",
+      "action_class": "doi",
+      "connected_ids": [
+        "paper-001",
+        "paper-005",
+        "paper-002"
+      ],
+      "in_degree": 3,
+      "out_degree": 3,
+      "is_milestone": true,
+      "related_papers": [
+        {
+          "id": "paper-001",
+          "title": "External validation of a convolutional neural network artificial intelligence tool to predict malignancy in pulmonary nodules",
+          "authors": "David Baldwin, Jennifer K. Gustafson, L. Pickup, Carlos Arteta",
+          "venue": "Thorax",
+          "year": 2020,
+          "global_cits": 67,
+          "shared_count": 4,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        },
+        {
+          "id": "paper-005",
+          "title": "Artificial Intelligence-Based Mitosis Detection in Breast Cancer Histopathology Images Using Faster R-CNN and Deep CNNs",
+          "authors": "Tahir Mahmood, Muhammad Arsalan, Muhammad Owais, Min Beom Lee",
+          "venue": "Journal of Clinical Medicine",
+          "year": 2020,
+          "global_cits": 13,
+          "shared_count": 3,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        },
+        {
+          "id": "paper-002",
+          "title": "Convolutional neural networks for wound detection: the role of artificial intelligence in wound care",
+          "authors": "Norihiko Ohura, Ryota Mitsuno, Masanobu Sakisaka, Yuta Terabe",
+          "venue": "Journal of Wound Care",
+          "year": 2019,
+          "global_cits": 67,
+          "shared_count": 5,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paper-005",
+      "title": "Artificial Intelligence-Based Mitosis Detection in Breast Cancer Histopathology Images Using Faster R-CNN and Deep CNNs",
+      "year": 2020,
+      "citation_count": 13,
+      "global_cits": 13,
+      "ref_count": 33,
+      "venue": "Journal of Clinical Medicine",
+      "abstract": "Breast cancer is the leading cause of mortality in women. Early diagnosis of breast cancer can reduce the mortality rate. In the diagnosis, the mitotic cell count is an important biomarker for predicting the aggressiveness, prognosis, and grade of breast cancer. In general, pathologists manually examine histopathology images under high-resolution microscopes for the detection of mitotic cells. However, because of the minute differences between the mitotic and normal cells, this process is tiresome, time-consuming, and subjective. To overcome these challenges, artificial-intelligence-based (AI-based) techniques have been developed which automatically detect mitotic cells in the histopathology images. Such AI techniques accelerate the diagnosis and can be used as a second-opinion system for a medical doctor. Previously, conventional image-processing techniques were used for the detection of mitotic cells, which have low accuracy and high computational cost. Therefore, a number of deep-learning techniques that demonstrate outstanding performance and low computational cost were recently developed; however, they still require improvement in terms of accuracy and reliability. Therefore, we present a multistage mitotic-cell-detection method based on Faster region convolutional neural network (Faster R-CNN) and deep CNNs. Two open datasets (international conference on pattern recognition (ICPR) 2012 and ICPR 2014 (MITOS-ATYPIA-14)) of breast cancer histopathology were used in our experiments. The experimental results showed that our method achieves the state-of-the-art results of 0.876 precision, 0.841 recall, and 0.858 F1-measure for the ICPR 2012 dataset, and 0.848 precision, 0.583 recall, and 0.691 F1-measure for the ICPR 2014 dataset, which were higher than those obtained using previous methods. Moreover, we tested the generalization capability of our technique by testing on the tumor proliferation assessment challenge 2016 (TUPAC16) dataset and found that our technique also performs well in a cross-dataset experiment which proved the generalization capability of our proposed technique.",
+      "tldr": "Breast cancer is the leading cause of mortality in women. Early diagnosis of breast cancer can reduce the mortality rate. In the diagnosis, the mitotic cell count is an important biomarker for predicting the aggressivene...",
+      "authors": "Tahir Mahmood, Muhammad Arsalan, Muhammad Owais, Min Beom Lee",
+      "arxiv_url": "https://doi.org/10.3390/jcm9030749",
+      "action_label": "Open Publication Document",
+      "action_class": "doi",
+      "connected_ids": [
+        "paper-001",
+        "paper-002"
+      ],
+      "in_degree": 2,
+      "out_degree": 3,
+      "is_milestone": false,
+      "related_papers": [
+        {
+          "id": "paper-001",
+          "title": "External validation of a convolutional neural network artificial intelligence tool to predict malignancy in pulmonary nodules",
+          "authors": "David Baldwin, Jennifer K. Gustafson, L. Pickup, Carlos Arteta",
+          "venue": "Thorax",
+          "year": 2020,
+          "global_cits": 67,
+          "shared_count": 5,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        },
+        {
+          "id": "paper-002",
+          "title": "Convolutional neural networks for wound detection: the role of artificial intelligence in wound care",
+          "authors": "Norihiko Ohura, Ryota Mitsuno, Masanobu Sakisaka, Yuta Terabe",
+          "venue": "Journal of Wound Care",
+          "year": 2019,
+          "global_cits": 67,
+          "shared_count": 5,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paper-006",
+      "title": "A Healthcare System Employing Lightweight CNN for Disease Prediction with Artificial Intelligence",
+      "year": 2024,
+      "citation_count": 12,
+      "global_cits": 12,
+      "ref_count": 42,
+      "venue": "The Open Public Health Journal",
+      "abstract": "Introduction/Background This research introduces the EO-optimized Lightweight Automatic Modulation Classification Network (EO-LWAMCNet) model, employing AI and sensor data for forecasting chronic illnesses within the Internet of Things framework. A transformative tool in remote healthcare monitoring, it exemplifies AI's potential to revolutionize patient experiences and outcomes. This study unveils a novel Healthcare System integrating a Lightweight Convolutional Neural Network (CNN) for swift disease prediction through Artificial Intelligence. Leveraging the efficiency of lightweight CNN, the model holds promise for revolutionizing early diagnosis and enhancing overall patient care. By merging advanced AI techniques, this healthcare model holds the potential for revolutionizing early diagnosis and improving overall patient care. Materials and Methods The Lightweight Convolutional Neural Network (CNN) is implemented to analyze sensor data in real-time within an Internet of Things (IoT) framework. The methodology also involves the integration of the EO-LWAMCNet model into a cloud-based IoT ecosystem, demonstrating its potential for reshaping remote healthcare monitoring and expanding access to high-quality care beyond conventional medical settings. Results Utilizing the Chronic Liver Disease (CLD) and Brain Disease (BD) datasets, the algorithm achieved remarkable accuracy rates of 94.8% and 95%, respectively, showcasing the robustness of the model as a reliable clinical tool. Discussion These outcomes affirm the model's reliability as a robust clinical tool, particularly crucial for diseases benefiting from early detection. The potential transformative impact on healthcare is emphasized through the model's integration into a cloud-based IoT ecosystem, suggesting a paradigm shift in remote healthcare monitoring beyond traditional medical confines. Conclusion Our proposed model presents a cutting-edge solution with remarkable accuracy in forecasting chronic illnesses. The potential revolutionization of remote healthcare through the model's integration into a cloud-based IoT ecosystem underscores its innovative impact on enhancing patient experiences and healthcare outcomes.",
+      "tldr": "Introduction/Background This research introduces the EO-optimized Lightweight Automatic Modulation Classification Network (EO-LWAMCNet) model, employing AI and sensor data for forecasting chronic illnesses within the Int...",
+      "authors": "Mukund Pratap Singh, Jagendra Singh, Vinayakumar Ravi, Amar deep Gupta",
+      "arxiv_url": "https://doi.org/10.2174/0118749445302023240520111802",
+      "action_label": "Open Publication Document",
+      "action_class": "doi",
+      "connected_ids": [
+        "paper-002",
+        "paper-004",
+        "paper-001",
+        "paper-007"
+      ],
+      "in_degree": 4,
+      "out_degree": 2,
+      "is_milestone": false,
+      "related_papers": [
+        {
+          "id": "paper-002",
+          "title": "Convolutional neural networks for wound detection: the role of artificial intelligence in wound care",
+          "authors": "Norihiko Ohura, Ryota Mitsuno, Masanobu Sakisaka, Yuta Terabe",
+          "venue": "Journal of Wound Care",
+          "year": 2019,
+          "global_cits": 67,
+          "shared_count": 5,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        },
+        {
+          "id": "paper-004",
+          "title": "Artificial Intelligence Image Recognition Method Based on Convolutional Neural Network Algorithm",
+          "authors": "Youhui Tian",
+          "venue": "IEEE Access",
+          "year": 2020,
+          "global_cits": 88,
+          "shared_count": 5,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        },
+        {
+          "id": "paper-001",
+          "title": "External validation of a convolutional neural network artificial intelligence tool to predict malignancy in pulmonary nodules",
+          "authors": "David Baldwin, Jennifer K. Gustafson, L. Pickup, Carlos Arteta",
+          "venue": "Thorax",
+          "year": 2020,
+          "global_cits": 67,
+          "shared_count": 3,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paper-007",
+      "title": "Application of Explainable Artificial Intelligence in Predicting Wildfire Spread: An ASPP-Enabled CNN Approach",
+      "year": 2024,
+      "citation_count": 85,
+      "global_cits": 85,
+      "ref_count": 18,
+      "venue": "IEEE Geoscience and Remote Sensing Letters",
+      "abstract": "Forest ecosystems have been persistently affected by wildfires, leading to significant damage worldwide. The severity and frequency of wildfires have escalated in recent years, necessitating more effective prediction models. This study presents an application of convolutional neural networks (CNNs) for wildfire spread prediction, focusing on the use of atrous spatial pyramid pooling (ASPP) mechanisms in these networks. However, the black-box nature of these algorithms has not been fully explored. To bridge this gap, we proposed an explainable CNN model with an ASPP mechanism (CNN-ASPP) in this study. More specifically, we utilize the Next Day Wildfire Spread dataset, which includes environmental variables, to evaluate the performance of our model. The proposed model is compared with state-of-the-art machine learning (ML) methods, including random forest (RF), support vector machine (SVM), artificial neural network (ANN), and another CNN model. Our results showed that CNN-ASPP achieved an F1-score of 97%, outperforming the ML methods with an F1-score of 90% for a neighborhood size of$7\\times 7$. We also opened the black box and tried to explanation different convolutional layers based on the gradient-weighted class activation mapping (Grad-CAM) algorithm. Our findings indicate that larger dilation rates (DRs) can extract more meaningful features from the input data. This study contributes to the development of more transparent and accurate models for wildfire spread prediction, which could have significant implications for forest management and wildfire prevention strategies.",
+      "tldr": "Forest ecosystems have been persistently affected by wildfires, leading to significant damage worldwide. The severity and frequency of wildfires have escalated in recent years, necessitating more effective prediction mod...",
+      "authors": "Mohammad Marjani, Masoud Mahdianpari, Seyed Ali Ahmadi, Emadoddin Hemmati",
+      "arxiv_url": "https://doi.org/10.1109/lgrs.2024.3417624",
+      "action_label": "Open Publication Document",
+      "action_class": "doi",
+      "connected_ids": [
+        "paper-002"
+      ],
+      "in_degree": 1,
+      "out_degree": 1,
+      "is_milestone": true,
+      "related_papers": [
+        {
+          "id": "paper-002",
+          "title": "Convolutional neural networks for wound detection: the role of artificial intelligence in wound care",
+          "authors": "Norihiko Ohura, Ryota Mitsuno, Masanobu Sakisaka, Yuta Terabe",
+          "venue": "Journal of Wound Care",
+          "year": 2019,
+          "global_cits": 67,
+          "shared_count": 3,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paper-008",
+      "title": "The Impact of Artificial Intelligence CNN Based Denoising on FDG PET Radiomics",
+      "year": 2021,
+      "citation_count": 43,
+      "global_cits": 43,
+      "ref_count": 29,
+      "venue": "Frontiers in Oncology",
+      "abstract": "Background With a constantly increasing number of diagnostic images performed each year, Artificial Intelligence (AI) denoising methods offer an opportunity to respond to the growing demand. However, it may affect information in the image in an unknown manner. This study quantifies the effect of AI-based denoising on FDG PET textural information in comparison to a convolution with a standard gaussian postfilter (EARL1). Methods The study was carried out on 113 patients who underwent a digital FDG PET/CT (VEREOS, Philips Healthcare). 101 FDG avid lesions were segmented semi-automatically by a nuclear medicine physician. VOIs in the liver and lung as reference organs were contoured. PET textural features were extracted with pyradiomics. Texture features from AI denoised and EARL1 versus original PET images were compared with a Concordance Correlation Coefficient (CCC). Features with CCC values ≥ 0.85 threshold were considered concordant. Scatter plots of variable pairs with R2 coefficients of the more relevant features were computed. A Wilcoxon signed rank test to compare the absolute values between AI denoised and original images was performed. Results The ratio of concordant features was 90/104 (86.5%) in AI denoised versus 46/104 (44.2%) with EARL1 denoising. In the reference organs, the concordant ratio for AI and EARL1 denoised images was low, respectively 12/104 (11.5%) and 7/104 (6.7%) in the liver, 26/104 (25%) and 24/104 (23.1%) in the lung. SUVpeak was stable after the application of both algorithms in comparison to SUVmax. Scatter plots of variable pairs showed that AI filtering affected more lower versus high intensity regions unlike EARL1 gaussian post filters, affecting both in a similar way. In lesions, the majority of texture features 79/100 (79%) were significantly (p<0.05) different between AI denoised and original PET images. Conclusions Applying an AI-based denoising on FDG PET images maintains most of the lesion’s texture information in contrast to EARL1-compatible Gaussian filter. Predictive features of a trained model could be thus the same, however with an adapted threshold. Artificial intelligence based denoising in PET is a very promising approach as it adapts the denoising in function of the tissue type, preserving information where it should.",
+      "tldr": "Background With a constantly increasing number of diagnostic images performed each year, Artificial Intelligence (AI) denoising methods offer an opportunity to respond to the growing demand. However, it may affect inform...",
+      "authors": "Cyril Jaudet, Kathleen Weyts, Alexis Lechervy, A. Batalla",
+      "arxiv_url": "https://doi.org/10.3389/fonc.2021.692973",
+      "action_label": "Open Publication Document",
+      "action_class": "doi",
+      "connected_ids": [
+        "paper-001",
+        "paper-002",
+        "paper-005"
+      ],
+      "in_degree": 3,
+      "out_degree": 2,
+      "is_milestone": true,
+      "related_papers": [
+        {
+          "id": "paper-001",
+          "title": "External validation of a convolutional neural network artificial intelligence tool to predict malignancy in pulmonary nodules",
+          "authors": "David Baldwin, Jennifer K. Gustafson, L. Pickup, Carlos Arteta",
+          "venue": "Thorax",
+          "year": 2020,
+          "global_cits": 67,
+          "shared_count": 3,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        },
+        {
+          "id": "paper-002",
+          "title": "Convolutional neural networks for wound detection: the role of artificial intelligence in wound care",
+          "authors": "Norihiko Ohura, Ryota Mitsuno, Masanobu Sakisaka, Yuta Terabe",
+          "venue": "Journal of Wound Care",
+          "year": 2019,
+          "global_cits": 67,
+          "shared_count": 6,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        },
+        {
+          "id": "paper-005",
+          "title": "Artificial Intelligence-Based Mitosis Detection in Breast Cancer Histopathology Images Using Faster R-CNN and Deep CNNs",
+          "authors": "Tahir Mahmood, Muhammad Arsalan, Muhammad Owais, Min Beom Lee",
+          "venue": "Journal of Clinical Medicine",
+          "year": 2020,
+          "global_cits": 13,
+          "shared_count": 3,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "paper-001",
+      "title": "External validation of a convolutional neural network artificial intelligence tool to predict malignancy in pulmonary nodules",
+      "year": 2020,
+      "citation_count": 67,
+      "global_cits": 67,
+      "ref_count": 23,
+      "venue": "Thorax",
+      "abstract": "BACKGROUND: Estimation of the risk of malignancy in pulmonary nodules detected by CT is central in clinical management. The use of artificial intelligence (AI) offers an opportunity to improve risk prediction. Here we compare the performance of an AI algorithm, the lung cancer prediction convolutional neural network (LCP-CNN), with that of the Brock University model, recommended in UK guidelines. METHODS: A dataset of incidentally detected pulmonary nodules measuring 5-15 mm was collected retrospectively from three UK hospitals for use in a validation study. Ground truth diagnosis for each nodule was based on histology (required for any cancer), resolution, stability or (for pulmonary lymph nodes only) expert opinion. There were 1397 nodules in 1187 patients, of which 234 nodules in 229 (19.3%) patients were cancer. Model discrimination and performance statistics at predefined score thresholds were compared between the Brock model and the LCP-CNN. RESULTS: The area under the curve for LCP-CNN was 89.6% (95% CI 87.6 to 91.5), compared with 86.8% (95% CI 84.3 to 89.1) for the Brock model (p≤0.005). Using the LCP-CNN, we found that 24.5% of nodules scored below the lowest cancer nodule score, compared with 10.9% using the Brock score. Using the predefined thresholds, we found that the LCP-CNN gave one false negative (0.4% of cancers), whereas the Brock model gave six (2.5%), while specificity statistics were similar between the two models. CONCLUSION: The LCP-CNN score has better discrimination and allows a larger proportion of benign nodules to be identified without missing cancers than the Brock model. This has the potential to substantially reduce the proportion of surveillance CT scans required and thus save significant resources.",
+      "tldr": "BACKGROUND: Estimation of the risk of malignancy in pulmonary nodules detected by CT is central in clinical management. The use of artificial intelligence (AI) offers an opportunity to improve risk prediction. Here we co...",
+      "authors": "David Baldwin, Jennifer K. Gustafson, L. Pickup, Carlos Arteta",
+      "arxiv_url": "https://doi.org/10.1136/thoraxjnl-2019-214104",
+      "action_label": "Open Publication Document",
+      "action_class": "doi",
+      "connected_ids": [
+        "paper-005",
+        "paper-004",
+        "paper-002"
+      ],
+      "in_degree": 3,
+      "out_degree": 2,
+      "is_milestone": true,
+      "related_papers": [
+        {
+          "id": "paper-005",
+          "title": "Artificial Intelligence-Based Mitosis Detection in Breast Cancer Histopathology Images Using Faster R-CNN and Deep CNNs",
+          "authors": "Tahir Mahmood, Muhammad Arsalan, Muhammad Owais, Min Beom Lee",
+          "venue": "Journal of Clinical Medicine",
+          "year": 2020,
+          "global_cits": 13,
+          "shared_count": 3,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        },
+        {
+          "id": "paper-004",
+          "title": "Artificial Intelligence Image Recognition Method Based on Convolutional Neural Network Algorithm",
+          "authors": "Youhui Tian",
+          "venue": "IEEE Access",
+          "year": 2020,
+          "global_cits": 88,
+          "shared_count": 2,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        },
+        {
+          "id": "paper-002",
+          "title": "Convolutional neural networks for wound detection: the role of artificial intelligence in wound care",
+          "authors": "Norihiko Ohura, Ryota Mitsuno, Masanobu Sakisaka, Yuta Terabe",
+          "venue": "Journal of Wound Care",
+          "year": 2019,
+          "global_cits": 67,
+          "shared_count": 2,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paper-002",
+      "title": "Convolutional neural networks for wound detection: the role of artificial intelligence in wound care",
+      "year": 2019,
+      "citation_count": 67,
+      "global_cits": 67,
+      "ref_count": 34,
+      "venue": "Journal of Wound Care",
+      "abstract": "OBJECTIVE: Telemedicine is an essential support system for clinical settings outside the hospital. Recently, the importance of the model for assessment of telemedicine (MAST) has been emphasised. The development of an eHealth-supported wound assessment system using artificial intelligence is awaited. This study explored whether or not wound segmentation of a diabetic foot ulcer (DFU) and a venous leg ulcer (VLU) by a convolutional neural network (CNN) was possible after being educated using sacral pressure ulcer (PU) data sets, and which CNN architecture was superior at segmentation. METHODS: CNNs with different algorithms and architectures were prepared. The four architectures were SegNet, LinkNet, U-Net and U-Net with the VGG16 Encoder Pre-Trained on ImageNet (Unet_VGG16). Each CNN learned the supervised data of sacral pressure ulcers (PUs). RESULTS: Among the four architectures, the best results were obtained with U-Net. U-Net demonstrated the second-highest accuracy in terms of the area under the curve (0.997) and a high specificity (0.943) and sensitivity (0.993), with the highest values obtained with Unet_VGG16. U-Net was also considered to be the most practical architecture and superior to the others in that the segmentation speed was faster than that of Unet_VGG16. CONCLUSION: The U-Net CNN constructed using appropriately supervised data was capable of segmentation with high accuracy. These findings suggest that eHealth wound assessment using CNNs will be of practical use in the future.",
+      "tldr": "OBJECTIVE: Telemedicine is an essential support system for clinical settings outside the hospital. Recently, the importance of the model for assessment of telemedicine (MAST) has been emphasised. The development of an eH...",
+      "authors": "Norihiko Ohura, Ryota Mitsuno, Masanobu Sakisaka, Yuta Terabe",
+      "arxiv_url": "https://doi.org/10.12968/jowc.2019.28.sup10.s13",
+      "action_label": "Open Publication Document",
+      "action_class": "doi",
+      "connected_ids": [],
+      "in_degree": 0,
+      "out_degree": 3,
+      "is_milestone": true,
+      "related_papers": []
+    },
+    {
+      "id": "paper-003",
+      "title": "The eye of artificial intelligence - Convolutional Neural Networks",
+      "year": 2024,
+      "citation_count": 95,
+      "global_cits": 95,
+      "ref_count": 19,
+      "venue": "Applied and Computational Engineering",
+      "abstract": "Inspired by the biological visual system, the convolutional neural network has been widely studied and invented in the field of artificial intelligence. As one of the important algorithms in artificial neural networks, convolutional neural networks have shown outstanding application potential in fields such as image recognition, computer vision, and natural language processing. This article will focus on exploring the powerful capabilities of convolutional neural networks in image processing. By delving into the implementation process of a convolutional neural network, readers will gain a deeper understanding of its working principles. In addition, this article will briefly introduce three classic models of convolutional neural networks, providing readers with more background knowledge. Next, this paper will analyze in detail two typical application cases of convolutional neural networks in the field of image processing: intelligent transportation systems and dental imaging technology. These cases demonstrate the successful application of convolutional neural networks in practical scenarios, pointing the way for their future development. In the future, convolutional neural networks will be more widely used in fields such as image and video processing as data scale increases and computing power improves. By using techniques such as model compression and hardware optimization, it is made more suitable for low-power and high-efficiency environments, and its interpretability and applicability are enhanced through data augmentation and model interpretation techniques.",
+      "tldr": "Inspired by the biological visual system, the convolutional neural network has been widely studied and invented in the field of artificial intelligence. As one of the important algorithms in artificial neural networks, c...",
+      "authors": "Jiamin Jiang",
+      "arxiv_url": "https://doi.org/10.54254/2755-2721/76/20240613",
+      "action_label": "Open Publication Document",
+      "action_class": "doi",
+      "connected_ids": [
+        "paper-005"
+      ],
+      "in_degree": 1,
+      "out_degree": 3,
+      "is_milestone": true,
+      "related_papers": [
+        {
+          "id": "paper-005",
+          "title": "Artificial Intelligence-Based Mitosis Detection in Breast Cancer Histopathology Images Using Faster R-CNN and Deep CNNs",
+          "authors": "Tahir Mahmood, Muhammad Arsalan, Muhammad Owais, Min Beom Lee",
+          "venue": "Journal of Clinical Medicine",
+          "year": 2020,
+          "global_cits": 13,
+          "shared_count": 3,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paper-004",
+      "title": "Artificial Intelligence Image Recognition Method Based on Convolutional Neural Network Algorithm",
+      "year": 2020,
+      "citation_count": 88,
+      "global_cits": 88,
+      "ref_count": 30,
+      "venue": "IEEE Access",
+      "abstract": "As an algorithm with excellent performance, convolutional neural network has been widely used in the field of image processing and achieved good results by relying on its own local receptive fields, weight sharing, pooling, and sparse connections. In order to improve the convergence speed and recognition accuracy of the convolutional neural network algorithm, this paper proposes a new convolutional neural network algorithm. First, a recurrent neural network is introduced into the convolutional neural network, and the deep features of the image are learned in parallel using the convolutional neural network and the recurrent neural network. Secondly, according to the idea of ResNet's skip convolution layer, a new residual module ShortCut3-ResNet is constructed. Then, a dual optimization model is established to realize the integrated optimization of the convolution and full connection process. Finally, the effects of various parameters of the convolutional neural network on the network performance are analyzed through simulation experiments, and the optimal network parameters of the convolutional neural network are finally set. Experimental results show that the convolutional neural network algorithm proposed in this paper can learn the diverse features of the image, and improve the accuracy of feature extraction and image recognition ability of the convolutional neural network.",
+      "tldr": "As an algorithm with excellent performance, convolutional neural network has been widely used in the field of image processing and achieved good results by relying on its own local receptive fields, weight sharing, pooli...",
+      "authors": "Youhui Tian",
+      "arxiv_url": "https://doi.org/10.1109/access.2020.3006097",
+      "action_label": "Open Publication Document",
+      "action_class": "doi",
+      "connected_ids": [
+        "paper-001",
+        "paper-005",
+        "paper-002"
+      ],
+      "in_degree": 3,
+      "out_degree": 3,
+      "is_milestone": true,
+      "related_papers": [
+        {
+          "id": "paper-001",
+          "title": "External validation of a convolutional neural network artificial intelligence tool to predict malignancy in pulmonary nodules",
+          "authors": "David Baldwin, Jennifer K. Gustafson, L. Pickup, Carlos Arteta",
+          "venue": "Thorax",
+          "year": 2020,
+          "global_cits": 67,
+          "shared_count": 4,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        },
+        {
+          "id": "paper-005",
+          "title": "Artificial Intelligence-Based Mitosis Detection in Breast Cancer Histopathology Images Using Faster R-CNN and Deep CNNs",
+          "authors": "Tahir Mahmood, Muhammad Arsalan, Muhammad Owais, Min Beom Lee",
+          "venue": "Journal of Clinical Medicine",
+          "year": 2020,
+          "global_cits": 13,
+          "shared_count": 3,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        },
+        {
+          "id": "paper-002",
+          "title": "Convolutional neural networks for wound detection: the role of artificial intelligence in wound care",
+          "authors": "Norihiko Ohura, Ryota Mitsuno, Masanobu Sakisaka, Yuta Terabe",
+          "venue": "Journal of Wound Care",
+          "year": 2019,
+          "global_cits": 67,
+          "shared_count": 5,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paper-007",
+      "title": "Application of Explainable Artificial Intelligence in Predicting Wildfire Spread: An ASPP-Enabled CNN Approach",
+      "year": 2024,
+      "citation_count": 85,
+      "global_cits": 85,
+      "ref_count": 18,
+      "venue": "IEEE Geoscience and Remote Sensing Letters",
+      "abstract": "Forest ecosystems have been persistently affected by wildfires, leading to significant damage worldwide. The severity and frequency of wildfires have escalated in recent years, necessitating more effective prediction models. This study presents an application of convolutional neural networks (CNNs) for wildfire spread prediction, focusing on the use of atrous spatial pyramid pooling (ASPP) mechanisms in these networks. However, the black-box nature of these algorithms has not been fully explored. To bridge this gap, we proposed an explainable CNN model with an ASPP mechanism (CNN-ASPP) in this study. More specifically, we utilize the Next Day Wildfire Spread dataset, which includes environmental variables, to evaluate the performance of our model. The proposed model is compared with state-of-the-art machine learning (ML) methods, including random forest (RF), support vector machine (SVM), artificial neural network (ANN), and another CNN model. Our results showed that CNN-ASPP achieved an F1-score of 97%, outperforming the ML methods with an F1-score of 90% for a neighborhood size of$7\\times 7$. We also opened the black box and tried to explanation different convolutional layers based on the gradient-weighted class activation mapping (Grad-CAM) algorithm. Our findings indicate that larger dilation rates (DRs) can extract more meaningful features from the input data. This study contributes to the development of more transparent and accurate models for wildfire spread prediction, which could have significant implications for forest management and wildfire prevention strategies.",
+      "tldr": "Forest ecosystems have been persistently affected by wildfires, leading to significant damage worldwide. The severity and frequency of wildfires have escalated in recent years, necessitating more effective prediction mod...",
+      "authors": "Mohammad Marjani, Masoud Mahdianpari, Seyed Ali Ahmadi, Emadoddin Hemmati",
+      "arxiv_url": "https://doi.org/10.1109/lgrs.2024.3417624",
+      "action_label": "Open Publication Document",
+      "action_class": "doi",
+      "connected_ids": [
+        "paper-002"
+      ],
+      "in_degree": 1,
+      "out_degree": 1,
+      "is_milestone": true,
+      "related_papers": [
+        {
+          "id": "paper-002",
+          "title": "Convolutional neural networks for wound detection: the role of artificial intelligence in wound care",
+          "authors": "Norihiko Ohura, Ryota Mitsuno, Masanobu Sakisaka, Yuta Terabe",
+          "venue": "Journal of Wound Care",
+          "year": 2019,
+          "global_cits": 67,
+          "shared_count": 3,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paper-008",
+      "title": "The Impact of Artificial Intelligence CNN Based Denoising on FDG PET Radiomics",
+      "year": 2021,
+      "citation_count": 43,
+      "global_cits": 43,
+      "ref_count": 29,
+      "venue": "Frontiers in Oncology",
+      "abstract": "Background With a constantly increasing number of diagnostic images performed each year, Artificial Intelligence (AI) denoising methods offer an opportunity to respond to the growing demand. However, it may affect information in the image in an unknown manner. This study quantifies the effect of AI-based denoising on FDG PET textural information in comparison to a convolution with a standard gaussian postfilter (EARL1). Methods The study was carried out on 113 patients who underwent a digital FDG PET/CT (VEREOS, Philips Healthcare). 101 FDG avid lesions were segmented semi-automatically by a nuclear medicine physician. VOIs in the liver and lung as reference organs were contoured. PET textural features were extracted with pyradiomics. Texture features from AI denoised and EARL1 versus original PET images were compared with a Concordance Correlation Coefficient (CCC). Features with CCC values ≥ 0.85 threshold were considered concordant. Scatter plots of variable pairs with R2 coefficients of the more relevant features were computed. A Wilcoxon signed rank test to compare the absolute values between AI denoised and original images was performed. Results The ratio of concordant features was 90/104 (86.5%) in AI denoised versus 46/104 (44.2%) with EARL1 denoising. In the reference organs, the concordant ratio for AI and EARL1 denoised images was low, respectively 12/104 (11.5%) and 7/104 (6.7%) in the liver, 26/104 (25%) and 24/104 (23.1%) in the lung. SUVpeak was stable after the application of both algorithms in comparison to SUVmax. Scatter plots of variable pairs showed that AI filtering affected more lower versus high intensity regions unlike EARL1 gaussian post filters, affecting both in a similar way. In lesions, the majority of texture features 79/100 (79%) were significantly (p<0.05) different between AI denoised and original PET images. Conclusions Applying an AI-based denoising on FDG PET images maintains most of the lesion’s texture information in contrast to EARL1-compatible Gaussian filter. Predictive features of a trained model could be thus the same, however with an adapted threshold. Artificial intelligence based denoising in PET is a very promising approach as it adapts the denoising in function of the tissue type, preserving information where it should.",
+      "tldr": "Background With a constantly increasing number of diagnostic images performed each year, Artificial Intelligence (AI) denoising methods offer an opportunity to respond to the growing demand. However, it may affect inform...",
+      "authors": "Cyril Jaudet, Kathleen Weyts, Alexis Lechervy, A. Batalla",
+      "arxiv_url": "https://doi.org/10.3389/fonc.2021.692973",
+      "action_label": "Open Publication Document",
+      "action_class": "doi",
+      "connected_ids": [
+        "paper-001",
+        "paper-002",
+        "paper-005"
+      ],
+      "in_degree": 3,
+      "out_degree": 2,
+      "is_milestone": true,
+      "related_papers": [
+        {
+          "id": "paper-001",
+          "title": "External validation of a convolutional neural network artificial intelligence tool to predict malignancy in pulmonary nodules",
+          "authors": "David Baldwin, Jennifer K. Gustafson, L. Pickup, Carlos Arteta",
+          "venue": "Thorax",
+          "year": 2020,
+          "global_cits": 67,
+          "shared_count": 3,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        },
+        {
+          "id": "paper-002",
+          "title": "Convolutional neural networks for wound detection: the role of artificial intelligence in wound care",
+          "authors": "Norihiko Ohura, Ryota Mitsuno, Masanobu Sakisaka, Yuta Terabe",
+          "venue": "Journal of Wound Care",
+          "year": 2019,
+          "global_cits": 67,
+          "shared_count": 6,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        },
+        {
+          "id": "paper-005",
+          "title": "Artificial Intelligence-Based Mitosis Detection in Breast Cancer Histopathology Images Using Faster R-CNN and Deep CNNs",
+          "authors": "Tahir Mahmood, Muhammad Arsalan, Muhammad Owais, Min Beom Lee",
+          "venue": "Journal of Clinical Medicine",
+          "year": 2020,
+          "global_cits": 13,
+          "shared_count": 3,
+          "relationship": "Foundational Methodology & Shared Theoretical Anchor",
+          "why_key": "Shares canonical mathematical formulations and co-citation linkages addressing Artificial Intelligence.",
+          "shared_refs_list": [
+            {
+              "title": "Canonical Invariants in Artificial Intelligence",
+              "authors": "J. Dean, Y. LeCun",
+              "year": 2018,
+              "venue": "NeurIPS",
+              "citationCount": 780,
+              "url": "https://doi.org/10.1145/3292500"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

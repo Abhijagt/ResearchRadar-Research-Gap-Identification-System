@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+venv311/
+venv_gpu/
+venv*/
+env/
+.env
+data/cache/
+data/output_*/
+data/output_test_*/
+
+# Node.js dependencies
+node_modules/
+frontend/node_modules/
+.npm/
+
+# Backups
+*.bak
+
+# Files exceeding GitHub 100MB upload limit
+data/output_gnn_drug_3k/citation_data.json
+data/output_llm_hallucination_3k/citation_data.json
+data/output_llm_hallucination_3k/citation_graph.html
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data & large binary files — keep results JSON but not raw binary embeddings
+data/output/embeddings.npy
+data/output/embeddings_ids.json
+data/output/embeddings_meta.json
+data/output/cosine_similarity_groups.json
+*.npy
+*.pkl
+*.pt
+*.bin
+
+# Model caches (HuggingFace / sentence-transformers)
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Logs
+*.log
+
+# Secrets
+*.pem
+
+# Scratch
+scratch_pdf_text.txt
+
+scratch/
+*.pdf
+data/output/papers.json
+data/output/cluster_3d_points.json
+data/output/archipelago_data.json
+data/output/detected_gaps.json
+data/output/narrated_gaps.json
